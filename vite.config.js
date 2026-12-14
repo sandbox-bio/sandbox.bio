@@ -1,6 +1,6 @@
 import path from "path";
 import { sveltekit } from "@sveltejs/kit/vite";
-import { defineConfig } from "vitest/config";
+import { defineConfig } from "vite";
 
 export default defineConfig({
 	plugins: [sveltekit()],
@@ -13,8 +13,5 @@ export default defineConfig({
 			$routes: path.resolve(__dirname, "./src/routes"),
 			$thirdparty: path.resolve(__dirname, "./src/thirdparty")
 		}
-	},
-	test: {
-		include: ["src/**/*.{test,spec}.{js,ts}"]
 	}
 });
